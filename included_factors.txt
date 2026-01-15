@@ -1,0 +1,92 @@
+📊 Factors Affecting Stock Price (with Impact %)
+
+1️⃣ Company Financial Performance — 25–30%
+(Most important for medium–long term)
+Revenue growth
+Profit margins
+EPS growth
+Cash flow
+Debt levels
+
+📌 Strong fundamentals = sustained price appreciation
+
+2️⃣ Earnings & Guidance (Quarterly Results) — 15–20%
+Earnings beat/miss
+Forward guidance
+Management commentary
+
+📌 Short-term sharp moves (±5–20%) often happen here
+
+3️⃣ Market Sentiment & Psychology — 10–15%
+Investor emotions (fear, greed)
+News headlines
+Social media, analyst opinions
+
+📌 Can override fundamentals in the short term
+
+4️⃣ Industry & Sector Performance — 10–12%
+Sector growth trends
+Peer performance
+Industry regulations
+
+📌 Even great companies fall in weak sectors
+
+5️⃣ Macroeconomic Factors — 8–12%
+Interest rates
+Inflation
+GDP growth
+
+Currency (USD/INR)
+
+📌 Rate hikes hurt growth stocks, help banks
+
+6️⃣ Institutional Activity (FII/DII) — 8–10%
+Mutual funds
+Foreign Institutional Investors
+Bulk & block deals
+
+📌 Heavy buying/selling moves prices fast
+
+7️⃣ Technical Factors — 6–10%
+Support & resistance
+Volume
+Moving averages
+Chart patterns
+
+📌 Dominant in short-term & swing trading
+
+8️⃣ Corporate Actions — 4–6%
+Dividends
+Stock splits
+Buybacks
+Mergers & acquisitions
+
+📌 Often creates re-rating or temporary spikes
+
+9️⃣ Government Policy & Regulations — 3–6%
+Tax changes
+Industry regulations
+Budget announcements
+
+📌 High impact on infra, energy, pharma, PSU stocks
+
+🔟 Global Events & Geopolitics — 3–5%
+Wars
+Global market crashes
+Oil prices
+US Fed decisions
+
+📌 Sudden & unpredictable, affects sentiment
+
+📌 Quick Summary Table
+Factor	Impact %
+Company Fundamentals	25–30%
+Earnings & Guidance	15–20%
+Market Sentiment	10–15%
+Sector Performance	10–12%
+Macroeconomics	8–12%
+Institutional Activity	8–10%
+Technical Analysis	6–10%
+Corporate Actions	4–6%
+Govt Policies	3–6%
+Global Events	3–5%
